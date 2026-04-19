@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Study Buddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar">
+      <div class="logo">🎓 Study Buddy</div>
+      <p class="tagline">Your free AI learning companion</p>
+      <div class="sidebar-info">
+        <div class="info-item">
+          <span>🤖 Powered by Google Gemini</span>
+        </div>
+        <div class="info-item">
+          <span>💸 Completely free</span>
+        </div>
+        <div class="info-item">
+          <span>🧠 Remembers conversation</span>
+        </div>
+      </div>
+      <button onclick="clearChat()" class="clear-btn">Clear Chat</button>
+    </div>
+
+    <div class="chat-panel">
+      <div class="chat-header">
+        <h1>Ask me anything</h1>
+        <span class="online-dot">● Online</span>
+      </div>
+
+      <div class="messages" id="messages">
+        <div class="message ai">
+          👋 Hi! I am your AI Study Buddy powered by Google Gemini.
+          Ask me about any topic — science, history, math, coding, anything!
+        </div>
+      </div>
+
+      <div class="input-row">
+        <textarea
+          id="questionInput"
+          placeholder="Ask any question... (Press Enter to send)"
+          rows="2"
+        ></textarea>
+        <button onclick="askQuestion()" id="askBtn">Ask AI ↗</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
